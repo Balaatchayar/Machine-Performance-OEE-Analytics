@@ -1,0 +1,24 @@
+Raw Machine Data (CSV)
+        ↓
+   Load with Pandas
+        ↓
+Calculate A / P / Q / OEE
+        ↓
+ Save to new CSV (optional)
+        ↓
+ Streamlit Dashboard
+        ↓
+ Factory Insights (efficiency, downtime, quality issues)
+
+
+
+
+
+
+availability = run_time / planned_time
+
+performance = (ideal cycle time × total_count) / run_time
+
+quality = good_count / total_count
+
+oee = availability × performance × quality
